@@ -6671,6 +6671,41 @@ entries:
   argo-cd:
   - annotations:
       artifacthub.io/changes: |
+        - kind: added
+          description: Document passing the monitoring API version to helm template and kustomize for ServiceMonitors and PrometheusRule
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v3.6.3
+    created: "2026-11-30T11:07:34.621830928Z"
+    dependencies:
+    - condition: redis-ha.enabled
+      name: redis-ha
+      repository: https://dandydeveloper.github.io/charts/
+      version: 4.38.0
+    description: A Helm chart for Argo CD, a declarative, GitOps continuous delivery
+      tool for Kubernetes.
+    digest: 9795acdf2bb550d8029e0d8ab15e3d923e804f828b63119fd66290eacadf8e4c
+    home: https://github.com/argoproj/argo-helm
+    icon: https://argo-cd.readthedocs.io/en/stable/assets/logo.png
+    keywords:
+    - argoproj
+    - argocd
+    - gitops
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argo-cd
+    sources:
+    - https://github.com/argoproj/argo-cd
+    - https://github.com/argoproj/argo-helm/tree/main/charts/argo-cd
+    urls:
+    - argo-cd-10.20.1.tgz
+    version: 10.20.1
+  - annotations:
+      artifacthub.io/changes: |
         - kind: security
           description: Stop mounting a service account token into the Redis pod, and into the repo server pod unless repo server RBAC is configured
       artifacthub.io/signKey: |
@@ -317562,6 +317597,33 @@ entries:
   - annotations:
       charts.openshift.io/name: HashiCorp Vault
     apiVersion: v2
+    appVersion: 2.2.2
+    created: "2026-11-30T11:07:22.915723167Z"
+    description: Official HashiCorp Vault Chart
+    digest: af113ee85a97e425dabd2c6a92f04cd46716a370c0dc4e66034d456647ada1de
+    home: https://www.vaultproject.io
+    icon: https://github.com/hashicorp/vault/raw/f22d202cde2018f9455dec755118a9b84586e082/Vault_PrimaryLogo_Black.png
+    keywords:
+    - vault
+    - security
+    - encryption
+    - secrets
+    - management
+    - automation
+    - infrastructure
+    kubeVersion: '>= 1.20.0-0'
+    name: vault
+    sources:
+    - https://github.com/hashicorp/vault
+    - https://github.com/hashicorp/vault-helm
+    - https://github.com/hashicorp/vault-k8s
+    - https://github.com/hashicorp/vault-csi-provider
+    urls:
+    - vault-0.35.0.tgz
+    version: 0.35.0
+  - annotations:
+      charts.openshift.io/name: HashiCorp Vault
+    apiVersion: v2
     appVersion: 2.0.4
     created: "2026-08-13T16:15:17.342257747Z"
     description: Official HashiCorp Vault Chart
@@ -346357,4 +346419,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-11-30T01:53:10.420952927Z"
+generated: "2026-11-30T11:07:34.609109579Z"
