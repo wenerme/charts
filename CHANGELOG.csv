@@ -9168,3 +9168,4 @@ main,vector,0.63.0,0.63.0-distroless-libc,2026-11-30T18:48:15.950Z
 main,kube-prometheus-stack,94.3.0,v0.95.2,2026-11-30T17:17:39.377Z
 main,argo-cd,10.20.2,v3.6.3,2026-11-30T11:29:00.448Z
 main,rancher,2.16.0,v2.16.0,2026-11-30T16:20:13.523Z
+main,kube-prometheus-stack,94.4.0,v0.95.2,2026-12-01T16:19:17.909Z
