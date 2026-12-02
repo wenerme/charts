@@ -49,10 +49,10 @@ apisix | 3.1.0 | 3.21.0 | 2026-11-20 16:55
 apisix-dashboard | 0.8.4 | 3.0.0 | 2026-11-20 16:55
 apisix-ingress-controller | 1.5.1 | 2.2.0 | 2026-11-30 09:52
 argo | 1.0.0 | v2.12.5 | 2022-03-01 23:04
-argo-cd | 10.20.2 | v3.6.3 | 2026-12-01 08:14
+argo-cd | 10.20.4 | v3.6.4 | 2026-12-02 22:02
 argo-events | 2.4.28 | v1.9.11 | 2026-11-09 10:24
 argo-rollouts | 2.43.12 | v1.10.2 | 2026-11-10 04:58
-argo-workflows | 2.0.19 | v4.1.7 | 2026-11-26 21:41
+argo-workflows | 2.0.20 | v4.1.7 | 2026-12-02 22:02
 argocd-applicationset | 1.12.1 | v0.4.1 | 2022-05-07 00:44
 argocd-image-updater | 1.5.0 | v1.5.0 | 2026-11-14 04:58
 argocd-notifications | 1.8.1 | v1.2.1 | 2022-05-07 00:44
@@ -81,7 +81,7 @@ juicefs-csi-driver | 0.34.0 | 0.34.0 | 2026-11-20 16:55
 keycloak | 16.1.0 | 16.1.0 | 2022-03-01 23:05
 kube-prometheus | 11.3.10 | 0.85.0 | 2025-08-22 04:37
 kube-prometheus-stack | 94.4.0 | v0.95.2 | 2026-12-02 00:27
-kube-state-metrics | 9.1.0 | 2.20.0 | 2026-11-22 23:57
+kube-state-metrics | 9.1.1 | 2.20.0 | 2026-12-02 22:02
 kubed | v0.13.2 | v0.13.2 | 2022-02-25 01:48
 kubernetes-dashboard | 7.14.0 |  | 2025-10-30 22:06
 linkerd2 | 2.10.2 | stable-2.10.2 | 2022-03-01 23:05
@@ -105,7 +105,7 @@ opensearch | 3.11.0 | 3.10.1 | 2026-11-26 11:58
 opensearch-dashboards | 3.10.0 | 3.10.0 | 2026-11-18 20:04
 postgres-operator | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 postgres-operator-ui | 1.7.1 | 1.7.1 | 2022-03-01 23:05
-prometheus | 31.0.0 | v3.16.0 | 2026-11-26 21:40
+prometheus | 31.0.1 | v3.16.0 | 2026-12-02 22:02
 prometheus-blackbox-exporter | 12.0.0 | v0.29.1 | 2026-11-25 20:13
 prometheus-mysql-exporter | 2.17.1 | v0.21.0 | 2026-11-06 07:18
 prometheus-nats-exporter | 2.23.4 | 0.20.3 | 2026-11-07 02:56
@@ -139,7 +139,7 @@ yugabyte | 2026.1.3 | 2026.1.3.0-b100 | 2026-11-06 07:18
 Name | Version | App Version | Created
 -----|---------|-------------|--------
 haproxy | 1.31.2 | 3.4.9 | 2026-11-27 06:50
-kubernetes-ingress | 1.58.0 | 3.4.1 | 2026-11-28 21:55
+kubernetes-ingress | 1.58.1 | 3.4.2 | 2026-12-02 22:02
 
 ## wener
 
