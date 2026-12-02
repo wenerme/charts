@@ -983,6 +983,37 @@ entries:
   kubernetes-ingress:
   - annotations:
       artifacthub.io/category: networking
+      artifacthub.io/changes: '- Use Ingress Controller 3.4.2 version for base image'
+      artifacthub.io/images: |
+        - name: controller
+          image: docker.io/haproxytech/kubernetes-ingress:3.4.2
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: support
+          url: https://github.com/haproxytech/helm-charts/issues
+    apiVersion: v2
+    appVersion: 3.4.2
+    created: "2026-12-02T14:02:37.287136248Z"
+    description: A Helm chart for HAProxy Kubernetes Ingress Controller
+    digest: e9c153ac85e3144c83f893859c5ea6b9c2ebd7358b0dd5d08e7e8e707da6760d
+    home: https://github.com/haproxytech/helm-charts/tree/main/kubernetes-ingress
+    icon: https://raw.githubusercontent.com/haproxytech/helm-charts/main/kubernetes-ingress/chart-icon.png
+    keywords:
+    - ingress
+    - haproxy
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - email: dkorunic@haproxy.com
+      name: Dinko Korunic
+    name: kubernetes-ingress
+    sources:
+    - https://github.com/haproxytech/kubernetes-ingress
+    type: application
+    urls:
+    - kubernetes-ingress-1.58.1.tgz
+    version: 1.58.1
+  - annotations:
+      artifacthub.io/category: networking
       artifacthub.io/changes: |-
         - Make topologySpreadConstraints labelSelector optional by using chart wide selectorLabels by default
         - Pass controller's extraArgs through tpl function
@@ -3717,4 +3748,4 @@ entries:
     urls:
     - kubernetes-ingress-1.19.0.tgz
     version: 1.19.0
-generated: "2026-11-28T13:55:56.385277999Z"
+generated: "2026-12-02T14:02:37.285485549Z"
