@@ -8,6 +8,36 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: v0.35.1
+    created: "2026-12-03T16:46:59.063764346Z"
+    description: The Alertmanager handles alerts sent by client applications such
+      as the Prometheus server.
+    digest: f491495f6101e88bf7b8d477375928252cd51262ff818c34d067cba2488919a2
+    home: https://prometheus.io/
+    icon: https://raw.githubusercontent.com/prometheus/prometheus.github.io/master/assets/prometheus_logo-cb55bb5c346.png
+    keywords:
+    - monitoring
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: monotek23@gmail.com
+      name: monotek
+      url: https://github.com/monotek
+    - email: naseem@transit.app
+      name: naseemkullah
+      url: https://github.com/naseemkullah
+    name: alertmanager
+    sources:
+    - https://github.com/prometheus/alertmanager
+    type: application
+    urls:
+    - alertmanager-2.5.3.tgz
+    version: 2.5.3
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/prometheus-community/helm-charts
+    apiVersion: v2
+    appVersion: v0.35.1
     created: "2026-11-25T02:58:19.918670215Z"
     description: The Alertmanager handles alerts sent by client applications such
       as the Prometheus server.
@@ -44469,6 +44499,22 @@ entries:
     version: v0.15.2
   cockroachdb:
   - apiVersion: v1
+    appVersion: 26.4.2
+    created: "2026-12-03T16:47:14.51535885Z"
+    description: CockroachDB is a scalable, survivable, strongly-consistent SQL database.
+    digest: c0797a9631e0f7115a594a6bc273ee5e773e73b13d246f3b7d50c5fa49fd2de7
+    home: https://www.cockroachlabs.com
+    icon: https://raw.githubusercontent.com/cockroachdb/cockroach/master/docs/media/cockroach_db.png
+    maintainers:
+    - email: helm-charts@cockroachlabs.com
+      name: cockroachlabs
+    name: cockroachdb
+    sources:
+    - https://github.com/cockroachdb/cockroach
+    urls:
+    - cockroachdb-23.0.3.tgz
+    version: 23.0.3
+  - apiVersion: v1
     appVersion: 26.4.1
     created: "2026-11-18T20:49:31.087068128Z"
     description: CockroachDB is a scalable, survivable, strongly-consistent SQL database.
@@ -46869,6 +46915,43 @@ entries:
     - cockroachdb-4.1.6.tgz
     version: 4.1.6
   consul:
+  - annotations:
+      artifacthub.io/images: |
+        - name: consul
+          image: hashicorp/consul:2.1.1
+        - name: consul-k8s-control-plane
+          image: hashicorp/consul-k8s-control-plane:2.1.1
+        - name: consul-dataplane
+          image: hashicorp/consul-dataplane:2.1.1
+        - name: envoy
+          image: envoyproxy/envoy:v1.39.1
+      artifacthub.io/license: MPL-2.0
+      artifacthub.io/links: |
+        - name: Documentation
+          url: https://www.consul.io/docs/k8s
+        - name: hashicorp/consul
+          url: https://github.com/hashicorp/consul
+        - name: hashicorp/consul-k8s
+          url: https://github.com/hashicorp/consul-k8s
+      artifacthub.io/prerelease: "false"
+      artifacthub.io/signKey: |
+        fingerprint: C874011F0AB405110D02105534365D9472D7468F
+        url: https://keybase.io/hashicorp/pgp_keys.asc
+    apiVersion: v2
+    appVersion: 2.1.1
+    created: "2026-12-03T16:46:44.176536692Z"
+    description: Official HashiCorp Consul Chart
+    digest: 6048d1f4a4a6a1986ede38c94683cfba2a54c679c10454a7feb24e8f9a8d45d6
+    home: https://www.consul.io
+    icon: https://raw.githubusercontent.com/hashicorp/consul-k8s/main/assets/icon.png
+    kubeVersion: '>=1.22.0-0'
+    name: consul
+    sources:
+    - https://github.com/hashicorp/consul
+    - https://github.com/hashicorp/consul-k8s
+    urls:
+    - consul-2.1.1.tgz
+    version: 2.1.1
   - annotations:
       artifacthub.io/images: |
         - name: consul
@@ -49620,6 +49703,38 @@ entries:
     - consul-0.22.0.tgz
     version: 0.22.0
   dapr:
+  - apiVersion: v2
+    appVersion: 1.19.3
+    created: "2026-12-03T16:47:08.719454016Z"
+    dependencies:
+    - name: dapr_rbac
+      repository: file://dapr_rbac
+      version: 1.19.3
+    - name: dapr_operator
+      repository: file://dapr_operator
+      version: 1.19.3
+    - name: dapr_placement
+      repository: file://dapr_placement
+      version: 1.19.3
+    - name: dapr_sidecar_injector
+      repository: file://dapr_sidecar_injector
+      version: 1.19.3
+    - name: dapr_sentry
+      repository: file://dapr_sentry
+      version: 1.19.3
+    - name: dapr_scheduler
+      repository: file://dapr_scheduler
+      version: 1.19.3
+    - name: dapr_config
+      repository: file://dapr_config
+      version: 1.19.3
+    description: A Helm chart for Dapr on Kubernetes
+    digest: 9ed6cc11de044e234f47f25860ecd610b9bcc663b0388fc49412a84698ff7d23
+    icon: https://dapr.io/images/dapr.svg
+    name: dapr
+    urls:
+    - dapr-1.19.3.tgz
+    version: 1.19.3
   - apiVersion: v2
     appVersion: 1.19.2
     created: "2026-11-19T10:38:21.640281653Z"
@@ -80853,6 +80968,27 @@ entries:
     - gitlab-5.0.5.tgz
     version: 5.0.5
   gitlab-runner:
+  - apiVersion: v1
+    appVersion: 19.6.2
+    created: "2026-12-03T16:47:24.77311396Z"
+    description: GitLab Runner
+    digest: 228bbca9cf4a3e7ea3b143dcedbe925882aa6c68ba6a639a07d941054ff6f851
+    icon: https://gitlab.com/uploads/-/system/project/avatar/250833/runner_logo.png
+    keywords:
+    - git
+    - ci
+    - deploy
+    maintainers:
+    - email: support@gitlab.com
+      name: GitLab Inc.
+    name: gitlab-runner
+    sources:
+    - https://gitlab.com/gitlab-org/charts/gitlab-runner
+    - https://gitlab.com/gitlab-org/gitlab-runner
+    - https://docs.gitlab.com/runner/
+    urls:
+    - gitlab-runner-0.95.2.tgz
+    version: 0.95.2
   - apiVersion: v1
     appVersion: 19.6.1
     created: "2026-11-25T02:58:37.730459493Z"
@@ -119381,6 +119517,82 @@ entries:
     - kube-prometheus-1.1.0.tgz
     version: 1.1.0
   kube-prometheus-stack:
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/prometheus-community/helm-charts
+        - name: Upstream Project
+          url: https://github.com/prometheus-operator/kube-prometheus
+        - name: Upgrade Process
+          url: https://github.com/prometheus-community/helm-charts/blob/main/charts/kube-prometheus-stack/README.md#upgrading-chart
+      artifacthub.io/operator: "true"
+    apiVersion: v2
+    appVersion: v0.95.2
+    created: "2026-12-03T16:46:59.101592481Z"
+    dependencies:
+    - condition: crds.enabled
+      name: crds
+      repository: ""
+      version: 0.0.0
+    - condition: kubeStateMetrics.enabled
+      name: kube-state-metrics
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 9.1.1
+    - condition: nodeExporter.enabled
+      name: prometheus-node-exporter
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 6.0.0
+    - condition: grafana.enabled
+      name: grafana
+      repository: oci://ghcr.io/grafana-community/helm-charts
+      version: 14.7.1
+    - condition: windowsMonitoring.enabled
+      name: prometheus-windows-exporter
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 0.14.1
+    description: kube-prometheus-stack collects Kubernetes manifests, Grafana dashboards,
+      and Prometheus rules combined with documentation and scripts to provide easy
+      to operate end-to-end Kubernetes cluster monitoring with Prometheus using the
+      Prometheus Operator.
+    digest: 2ea1d1d636578b935e77dc40f2ce16e88137871c6d2a57977225c9ad046ecc23
+    home: https://github.com/prometheus-operator/kube-prometheus
+    icon: https://raw.githubusercontent.com/prometheus/prometheus.github.io/master/assets/prometheus_logo-cb55bb5c346.png
+    keywords:
+    - operator
+    - prometheus
+    - kube-prometheus
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: andrew@quadcorps.co.uk
+      name: andrewgkew
+      url: https://github.com/andrewgkew
+    - email: gianrubio@gmail.com
+      name: gianrubio
+      url: https://github.com/gianrubio
+    - email: github.gkarthiks@gmail.com
+      name: gkarthiks
+      url: https://github.com/gkarthiks
+    - email: kube-prometheus-stack@sisti.pt
+      name: GMartinez-Sisti
+      url: https://github.com/GMartinez-Sisti
+    - email: github@jkroepke.de
+      name: jkroepke
+      url: https://github.com/jkroepke
+    - email: miroslav.hadzhiev@gmail.com
+      name: Xtigyro
+      url: https://github.com/Xtigyro
+    - email: quentin.bisson@gmail.com
+      name: QuentinBisson
+      url: https://github.com/QuentinBisson
+    name: kube-prometheus-stack
+    sources:
+    - https://github.com/prometheus-community/helm-charts
+    - https://github.com/prometheus-operator/kube-prometheus
+    type: application
+    urls:
+    - kube-prometheus-stack-94.4.1.tgz
+    version: 94.4.1
   - annotations:
       artifacthub.io/license: Apache-2.0
       artifacthub.io/links: |
@@ -254019,6 +254231,68 @@ entries:
           url: https://github.com/prometheus/prometheus
     apiVersion: v2
     appVersion: v3.16.0
+    created: "2026-12-03T16:46:59.10943631Z"
+    dependencies:
+    - condition: alertmanager.enabled
+      name: alertmanager
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 2.5.3
+    - condition: kube-state-metrics.enabled
+      name: kube-state-metrics
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 9.1.1
+    - condition: prometheus-node-exporter.enabled
+      name: prometheus-node-exporter
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 6.0.0
+    - condition: prometheus-pushgateway.enabled
+      name: prometheus-pushgateway
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 3.11.2
+    description: Prometheus is a monitoring system and time series database.
+    digest: b0ec14b05e6d34426292ae015c0482792e806a8a87256a2c731d438574cc0495
+    home: https://prometheus.io/
+    icon: https://raw.githubusercontent.com/prometheus/prometheus.github.io/master/assets/prometheus_logo-cb55bb5c346.png
+    keywords:
+    - monitoring
+    - prometheus
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - email: gianrubio@gmail.com
+      name: gianrubio
+      url: https://github.com/gianrubio
+    - email: zanhsieh@gmail.com
+      name: zanhsieh
+      url: https://github.com/zanhsieh
+    - email: miroslav.hadzhiev@gmail.com
+      name: Xtigyro
+      url: https://github.com/Xtigyro
+    - email: naseem@transit.app
+      name: naseemkullah
+      url: https://github.com/naseemkullah
+    - email: rootsandtrees@posteo.de
+      name: zeritti
+      url: https://github.com/zeritti
+    name: prometheus
+    sources:
+    - https://github.com/prometheus/alertmanager
+    - https://github.com/prometheus/prometheus
+    - https://github.com/prometheus/pushgateway
+    - https://github.com/prometheus/node_exporter
+    - https://github.com/kubernetes/kube-state-metrics
+    type: application
+    urls:
+    - prometheus-31.0.2.tgz
+    version: 31.0.2
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/prometheus-community/helm-charts
+        - name: Upstream Project
+          url: https://github.com/prometheus/prometheus
+    apiVersion: v2
+    appVersion: v3.16.0
     created: "2026-12-02T14:02:21.248057146Z"
     dependencies:
     - condition: alertmanager.enabled
@@ -346842,4 +347116,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-12-02T14:02:28.171897249Z"
+generated: "2026-12-03T16:47:24.771363636Z"
