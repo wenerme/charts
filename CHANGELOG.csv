@@ -9174,3 +9174,11 @@ main,kube-state-metrics,9.1.1,2.20.0,2026-12-01T19:30:42.785Z
 main,argo-cd,10.20.4,v3.6.4,2026-12-02T10:04:15.750Z
 main,argo-workflows,2.0.20,v4.1.7,2026-12-01T16:56:20.117Z
 haproxytech,kubernetes-ingress,1.58.1,3.4.2,2026-12-02T13:25:34.953Z
+main,consul,2.1.1,2.1.1,2026-12-03T05:05:54.590Z
+main,prometheus,31.0.2,v3.16.0,2026-12-02T14:41:28.620Z
+main,alertmanager,2.5.3,v0.35.1,2026-12-02T14:36:54.852Z
+main,kube-prometheus-stack,94.4.1,v0.95.2,2026-12-02T23:40:59.539Z
+main,dapr,1.19.3,1.19.3,2026-12-02T23:09:38.021Z
+main,cockroachdb,23.0.3,26.4.2,2026-12-03T01:45:09.565Z
+main,gitlab-runner,0.95.2,19.6.2,2026-12-03T01:56:37.911Z
+haproxytech,haproxy,1.32.0,3.5.0,2026-12-02T17:28:22.497Z
