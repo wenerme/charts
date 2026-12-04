@@ -9183,3 +9183,4 @@ main,cockroachdb,23.0.3,26.4.2,2026-12-03T01:45:09.565Z
 main,gitlab-runner,0.95.2,19.6.2,2026-12-03T01:56:37.911Z
 haproxytech,haproxy,1.32.0,3.5.0,2026-12-02T17:28:22.497Z
 main,kube-prometheus-stack,94.4.2,v0.95.2,2026-12-04T00:42:33.612Z
+main,kube-prometheus-stack,94.5.0,v0.95.2,2026-12-04T15:04:20.639Z
