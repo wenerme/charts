@@ -9188,3 +9188,4 @@ main,meshery,v1.0.86,v1.0.86,2026-12-04T22:15:34.504Z
 main,redis,28.3.18,8.10.4,2026-12-05T08:12:43.716Z
 main,redis,28.3.19,8.10.4,2026-12-05T21:35:26.317Z
 main,prometheus-blackbox-exporter,12.1.0,v0.30.0,2026-12-06T02:59:03.268Z
+main,prometheus-postgres-exporter,8.3.1,v0.21.1,2026-12-06T20:59:40.512Z
