@@ -106,7 +106,7 @@ opensearch-dashboards | 3.10.0 | 3.10.0 | 2026-11-18 20:04
 postgres-operator | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 postgres-operator-ui | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 prometheus | 31.0.2 | v3.16.0 | 2026-12-04 00:46
-prometheus-blackbox-exporter | 12.0.0 | v0.29.1 | 2026-11-25 20:13
+prometheus-blackbox-exporter | 12.1.0 | v0.30.0 | 2026-12-06 16:34
 prometheus-mysql-exporter | 2.17.1 | v0.21.0 | 2026-11-06 07:18
 prometheus-nats-exporter | 2.23.4 | 0.20.3 | 2026-11-07 02:56
 prometheus-node-exporter | 6.0.0 | 1.13.1 | 2026-11-22 23:57
