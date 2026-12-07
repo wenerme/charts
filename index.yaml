@@ -40848,6 +40848,33 @@ entries:
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
+          description: Document watch.namespaces in values.yaml
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.5.0
+    created: "2026-12-07T20:32:32.243632012Z"
+    description: A Helm chart for Argo CD Image Updater, a tool to automatically update
+      the container images of Kubernetes workloads which are managed by Argo CD
+    digest: c01f115a90fd666d97ad522aa4b9f9e169a1284294b2dab4f13af80894340865
+    home: https://github.com/argoproj-labs/argocd-image-updater
+    icon: https://argocd-image-updater.readthedocs.io/en/stable/assets/logo.png
+    keywords:
+    - argoproj
+    - argocd
+    - gitops
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argocd-image-updater
+    type: application
+    urls:
+    - argocd-image-updater-1.5.1.tgz
+    version: 1.5.1
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
           description: Bump argocd-image-updater to v1.5.0
       artifacthub.io/signKey: |
         fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
@@ -97198,6 +97225,32 @@ entries:
     - haproxy-ingress-0.0.27.tgz
     version: 0.0.27
   harbor:
+  - apiVersion: v1
+    appVersion: 2.15.5
+    created: "2026-12-07T20:32:38.00990161Z"
+    description: An open source trusted cloud native registry that stores, signs,
+      and scans content
+    digest: ee2a33740216ef8bd79f994b6b81fbedf0c64480ff40bb146f83475beffa9eb0
+    home: https://goharbor.io
+    icon: https://raw.githubusercontent.com/goharbor/website/main/static/img/logos/harbor-icon-color.png
+    keywords:
+    - docker
+    - registry
+    - harbor
+    maintainers:
+    - email: yan-yw.wang@broadcom.com
+      name: Yan Wang
+    - email: stone.zhang@broadcom.com
+      name: Stone Zhang
+    - email: miner.yang@broadcom.com
+      name: Miner Yang
+    name: harbor
+    sources:
+    - https://github.com/goharbor/harbor
+    - https://github.com/goharbor/harbor-helm
+    urls:
+    - harbor-1.19.5.tgz
+    version: 1.19.5
   - apiVersion: v1
     appVersion: 2.15.4
     created: "2026-10-16T06:54:38.202281748Z"
@@ -322739,6 +322792,84 @@ entries:
   - annotations:
       artifacthub.io/category: monitoring-logging
       artifacthub.io/changes: |
+        - '**Update note 1**: prometheus-node-exporter 6.x renders its default filesystem collector arguments from `prometheus-node-exporter.defaultArgs` and adds `prometheus-node-exporter.extraArgs` after them. If your values set `--collector.filesystem.mount-points-exclude` or `--collector.filesystem.fs-types-exclude` in `prometheus-node-exporter.extraArgs`, move them to `prometheus-node-exporter.defaultArgs`, otherwise node exporter fails to start because of the repeated flags.'
+        - '**Update note 2**: the sync-job removes the following kube-prometheus dashboards on upgrade, as they are disabled by default now: `apiserver`, `k8s-resources-cluster`, `k8s-resources-namespace`, `k8s-resources-node`, `k8s-resources-nodes-overview`, `k8s-resources-pod`, `k8s-resources-windows-cluster`, `k8s-resources-windows-namespace`, `k8s-resources-windows-pod`, `k8s-resources-workload`, `k8s-resources-workloads-namespace`, `k8s-windows-cluster-rsrc-use`, `k8s-windows-node-rsrc-use`, `node-cluster-rsrc-use`, `node-rsrc-use`, `nodes`, `nodes-aix`, `nodes-darwin`, `persistentvolumesusage`, `prometheus`, `prometheus-remote-write`. `k8s-resources-multicluster` is removed unless multicluster mode is enabled. To keep a dashboard, set `defaultDashboards.dashboards.<name>.enabled: true`.'
+        - bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)
+        - bump operator dependency chart to version 0.69.0 (operator v0.76.0). See full changelog [here](https://github.com/VictoriaMetrics/operator/releases/tag/v0.76.0)
+        - bump grafana dependency chart to version 14.5.1 (Grafana 13.3.2)
+        - bump kube-state-metrics dependency chart to version 9.1.0
+        - bump prometheus-node-exporter dependency chart to version 6.0.0 (node exporter v1.13.1). Its default filesystem collector arguments moved from `extraArgs` to `defaultArgs`, see update note 1.
+        - disable kube-prometheus dashboards that have no data with this chart (Windows, MacOS, AIX, Prometheus server) or overlap with other default dashboards, and install `k8s-resources-multicluster` dashboard only in multicluster mode, see update note 2. See [#3367](https://github.com/VictoriaMetrics/helm-charts/issues/3367).
+        - fixed sync-job deleting a VMRule or dashboard whose update failed. Updates are now retried on conflicts, orphaned resources aren't pruned when any source fails to parse or any resource fails to apply, and the job fails instead of reporting success. See [#3372](https://github.com/VictoriaMetrics/helm-charts/issues/3372).
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Sources
+          url: https://github.com/VictoriaMetrics/helm-charts/tree/master/charts/victoria-metrics-k8s-stack
+        - name: Charts repo
+          url: https://victoriametrics.github.io/helm-charts/
+        - name: Docs
+          url: https://docs.victoriametrics.com/victoriametrics/
+        - name: Changelog
+          url: https://docs.victoriametrics.com/helm/victoria-metrics-k8s-stack/changelog/
+        - name: App Changelog
+          url: https://docs.victoriametrics.com/victoriametrics/changelog/
+        - name: Operator Changelog
+          url: https://docs.victoriametrics.com/helm/victoria-metrics-operator/changelog/
+      artifacthub.io/operator: "true"
+      artifacthub.io/readme: |
+        # VictoriaMetrics K8s Stack Helm chart
+
+        Chart documentation is available [here](https://docs.victoriametrics.com/helm/victoria-metrics-k8s-stack/).
+        Changelog is [here](https://docs.victoriametrics.com/helm/victoria-metrics-k8s-stack/changelog/).
+    apiVersion: v2
+    appVersion: v1.158.0
+    created: "2026-12-07T20:32:27.893975886Z"
+    dependencies:
+    - name: victoria-metrics-common
+      repository: oci://ghcr.io/victoriametrics/helm-charts
+      version: 0.4.*
+    - condition: victoria-metrics-operator.enabled
+      name: victoria-metrics-operator
+      repository: oci://ghcr.io/victoriametrics/helm-charts
+      version: 0.69.*
+    - condition: kube-state-metrics.enabled
+      name: kube-state-metrics
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 9.1.*
+    - condition: prometheus-node-exporter.enabled
+      name: prometheus-node-exporter
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 6.0.*
+    - condition: grafana.enabled
+      name: grafana
+      repository: oci://ghcr.io/grafana-community/helm-charts
+      version: 14.5.*
+    description: Kubernetes monitoring on VictoriaMetrics stack. Includes VictoriaMetrics
+      Operator, Grafana dashboards, ServiceScrapes and VMRules
+    digest: 582a271de775df006eaa9ae9fefe930f190e419b5512b4e74b1de1a273ccd5c2
+    home: https://github.com/VictoriaMetrics/helm-charts
+    icon: https://avatars.githubusercontent.com/u/43720803?s=200&v=4
+    keywords:
+    - victoriametrics
+    - operator
+    - monitoring
+    - kubernetes
+    - observability
+    - tsdb
+    - metrics
+    - metricsql
+    - timeseries
+    kubeVersion: '>=1.25.0-0'
+    name: victoria-metrics-k8s-stack
+    sources:
+    - https://github.com/VictoriaMetrics/helm-charts
+    type: application
+    urls:
+    - victoria-metrics-k8s-stack-0.100.0.tgz
+    version: 0.100.0
+  - annotations:
+      artifacthub.io/category: monitoring-logging
+      artifacthub.io/changes: |
         - bump version of VL components to [v1.55.0](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)
       artifacthub.io/license: Apache-2.0
       artifacthub.io/links: |
@@ -347479,4 +347610,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-12-06T23:58:54.291515852Z"
+generated: "2026-12-07T20:32:38.006428852Z"
