@@ -9189,3 +9189,6 @@ main,redis,28.3.18,8.10.4,2026-12-05T08:12:43.716Z
 main,redis,28.3.19,8.10.4,2026-12-05T21:35:26.317Z
 main,prometheus-blackbox-exporter,12.1.0,v0.30.0,2026-12-06T02:59:03.268Z
 main,prometheus-postgres-exporter,8.3.1,v0.21.1,2026-12-06T20:59:40.512Z
+main,victoria-metrics-k8s-stack,0.100.0,v1.158.0,2026-12-07T12:36:43.099Z
+main,argocd-image-updater,1.5.1,v1.5.0,2026-12-07T14:35:05.366Z
+main,harbor,1.19.5,2.15.5,2026-11-25T11:05:06.355Z
