@@ -280021,6 +280021,33 @@ entries:
   prometheus-postgres-exporter:
   - apiVersion: v2
     appVersion: v0.21.1
+    created: "2026-12-06T23:58:54.292540984Z"
+    description: A Helm chart for prometheus postgres-exporter
+    digest: fc374030bb5a3217eb467f1065b958f08920d57337865d3d983e6dfd005124a1
+    home: https://github.com/prometheus-community/postgres_exporter
+    keywords:
+    - postgresql
+    - prometheus
+    - exporter
+    maintainers:
+    - email: gianrubio@gmail.com
+      name: gianrubio
+      url: https://github.com/gianrubio
+    - email: zanhsieh@gmail.com
+      name: zanhsieh
+      url: https://github.com/zanhsieh
+    - email: rootsandtrees@posteo.de
+      name: zeritti
+      url: https://github.com/zeritti
+    name: prometheus-postgres-exporter
+    sources:
+    - https://github.com/prometheus-community/postgres_exporter
+    type: application
+    urls:
+    - prometheus-postgres-exporter-8.3.1.tgz
+    version: 8.3.1
+  - apiVersion: v2
+    appVersion: v0.21.1
     created: "2026-11-18T20:49:24.038764302Z"
     description: A Helm chart for prometheus postgres-exporter
     digest: 6c0bdc6cbb104d0da8babd89748af20762813cfb015d38890759e5446ff99807
@@ -347452,4 +347479,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-12-06T08:34:42.609564345Z"
+generated: "2026-12-06T23:58:54.291515852Z"
