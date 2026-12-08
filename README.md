@@ -134,10 +134,10 @@ apisix | 3.1.0 | 3.21.0 | 2026-11-20 16:55
 apisix-dashboard | 0.8.4 | 3.0.0 | 2026-11-20 16:55
 apisix-ingress-controller | 1.5.1 | 2.2.0 | 2026-11-30 09:52
 argo | 1.0.0 | v2.12.5 | 2022-03-01 23:04
-argo-cd | 10.20.4 | v3.6.4 | 2026-12-02 22:02
+argo-cd | 10.20.6 | v3.6.4 | 2026-12-09 03:28
 argo-events | 2.4.28 | v1.9.11 | 2026-11-09 10:24
 argo-rollouts | 2.43.12 | v1.10.2 | 2026-11-10 04:58
-argo-workflows | 2.0.20 | v4.1.7 | 2026-12-02 22:02
+argo-workflows | 2.0.21 | v4.1.7 | 2026-12-09 03:28
 argocd-applicationset | 1.12.1 | v0.4.1 | 2022-05-07 00:44
 argocd-image-updater | 1.5.1 | v1.5.0 | 2026-12-08 04:32
 argocd-notifications | 1.8.1 | v1.2.1 | 2022-05-07 00:44
@@ -165,7 +165,7 @@ ingresses | 1.0.0 |  | 2022-03-01 23:05
 juicefs-csi-driver | 0.34.0 | 0.34.0 | 2026-11-20 16:55
 keycloak | 16.1.0 | 16.1.0 | 2022-03-01 23:05
 kube-prometheus | 11.3.10 | 0.85.0 | 2025-08-22 04:37
-kube-prometheus-stack | 94.5.0 | v0.95.2 | 2026-12-05 02:18
+kube-prometheus-stack | 94.6.0 | v0.95.2 | 2026-12-09 03:28
 kube-state-metrics | 9.1.1 | 2.20.0 | 2026-12-02 22:02
 kubed | v0.13.2 | v0.13.2 | 2022-02-25 01:48
 kubernetes-dashboard | 7.14.0 |  | 2025-10-30 22:06
@@ -191,7 +191,7 @@ opensearch-dashboards | 3.10.0 | 3.10.0 | 2026-11-18 20:04
 postgres-operator | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 postgres-operator-ui | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 prometheus | 31.0.2 | v3.16.0 | 2026-12-04 00:46
-prometheus-blackbox-exporter | 12.1.0 | v0.30.0 | 2026-12-06 16:34
+prometheus-blackbox-exporter | 12.1.1 | v0.30.0 | 2026-12-09 03:28
 prometheus-mysql-exporter | 2.17.1 | v0.21.0 | 2026-11-06 07:18
 prometheus-nats-exporter | 2.23.4 | 0.20.3 | 2026-11-07 02:56
 prometheus-node-exporter | 6.0.0 | 1.13.1 | 2026-11-22 23:57
@@ -202,7 +202,7 @@ prometheus-snmp-exporter | 9.21.1 | v0.31.0 | 2026-11-11 14:56
 prometheus-statsd-exporter | 1.1.1 | v0.28.0 | 2026-11-03 14:22
 prometheus-target | 1.0.0 |  | 2022-03-01 23:05
 rancher | 2.16.0 | v2.16.0 | 2026-12-01 08:15
-redis | 28.3.19 | 8.10.4 | 2026-12-06 08:48
+redis | 28.3.20 | 8.10.5 | 2026-12-09 03:28
 reflector | 10.0.81 | 10.0.81 | 2026-11-21 07:42
 reloader | 2.2.21 | v1.4.25 | 2026-11-23 19:03
 samba | 1.0.0 | 4.13.3 | 2022-03-01 23:05
@@ -214,7 +214,7 @@ traefik | 9.1.1 | 2.2.8 | 2020-09-04 22:51
 vault | 0.35.0 | 2.2.2 | 2026-11-30 19:07
 vector | 0.63.0 | 0.63.0-distroless-libc | 2026-12-01 08:14
 verdaccio | 7.6.0 | 7.1.1 | 2026-11-16 03:04
-victoria-metrics-k8s-stack | 0.100.0 | v1.158.0 | 2026-12-08 04:32
+victoria-metrics-k8s-stack | 0.100.1 | v1.158.0 | 2026-12-09 03:28
 victoria-metrics-operator | 0.69.0 | v0.76.0 | 2026-11-28 07:15
 wiki | 2.2.0 | latest | 2022-03-01 23:05
 yugabyte | 2026.1.3 | 2026.1.3.0-b100 | 2026-11-06 07:18
