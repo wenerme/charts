@@ -97361,6 +97361,32 @@ entries:
     version: 0.0.27
   harbor:
   - apiVersion: v1
+    appVersion: 2.16.0
+    created: "2026-12-09T18:15:35.567103626Z"
+    description: An open source trusted cloud native registry that stores, signs,
+      and scans content
+    digest: 6b7caf06c86ea94ef00aa6519769b48f634ecc3375ac68db4af724638bd03ae2
+    home: https://goharbor.io
+    icon: https://raw.githubusercontent.com/goharbor/website/main/static/img/logos/harbor-icon-color.png
+    keywords:
+    - docker
+    - registry
+    - harbor
+    maintainers:
+    - email: yan-yw.wang@broadcom.com
+      name: Yan Wang
+    - email: stone.zhang@broadcom.com
+      name: Stone Zhang
+    - email: miner.yang@broadcom.com
+      name: Miner Yang
+    name: harbor
+    sources:
+    - https://github.com/goharbor/harbor
+    - https://github.com/goharbor/harbor-helm
+    urls:
+    - harbor-1.20.0.tgz
+    version: 1.20.0
+  - apiVersion: v1
     appVersion: 2.15.5
     created: "2026-12-07T20:32:38.00990161Z"
     description: An open source trusted cloud native registry that stores, signs,
@@ -348002,4 +348028,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-12-09T04:17:22.98517018Z"
+generated: "2026-12-09T18:15:35.563849013Z"
