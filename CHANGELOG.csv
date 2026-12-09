@@ -9199,3 +9199,4 @@ main,kube-prometheus-stack,94.6.0,v0.95.2,2026-12-08T15:51:45.599Z
 main,victoria-metrics-k8s-stack,0.100.1,v1.158.0,2026-12-08T10:21:45.305Z
 main,argo-cd,10.20.6,v3.6.4,2026-12-08T07:55:39.194Z
 main,argo-workflows,2.0.21,v4.1.7,2026-12-08T07:23:18.906Z
+main,gitlab,10.6.4,v19.6.3,2026-12-09T03:46:23.476Z
