@@ -9200,3 +9200,5 @@ main,victoria-metrics-k8s-stack,0.100.1,v1.158.0,2026-12-08T10:21:45.305Z
 main,argo-cd,10.20.6,v3.6.4,2026-12-08T07:55:39.194Z
 main,argo-workflows,2.0.21,v4.1.7,2026-12-08T07:23:18.906Z
 main,gitlab,10.6.4,v19.6.3,2026-12-09T03:46:23.476Z
+main,harbor,1.20.0,2.16.0,2026-12-01T10:56:56.282Z
+haproxytech,kubernetes-ingress,1.58.2,3.4.3,2026-12-09T15:41:45.130Z
