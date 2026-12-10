@@ -132,7 +132,7 @@ alpine | 1.0.0 | 3.12.0 | 2022-03-01 23:04
 ambassador | 6.9.5 | 1.14.4 | 2022-06-14 06:04
 apisix | 3.1.0 | 3.21.0 | 2026-11-20 16:55
 apisix-dashboard | 0.8.4 | 3.0.0 | 2026-11-20 16:55
-apisix-ingress-controller | 1.5.1 | 2.2.0 | 2026-11-30 09:52
+apisix-ingress-controller | 1.5.2 | 2.2.0 | 2026-12-10 15:50
 argo | 1.0.0 | v2.12.5 | 2022-03-01 23:04
 argo-cd | 10.20.6 | v3.6.4 | 2026-12-09 03:28
 argo-events | 2.4.28 | v1.9.11 | 2026-11-09 10:24
@@ -165,8 +165,8 @@ ingresses | 1.0.0 |  | 2022-03-01 23:05
 juicefs-csi-driver | 0.34.0 | 0.34.0 | 2026-11-20 16:55
 keycloak | 16.1.0 | 16.1.0 | 2022-03-01 23:05
 kube-prometheus | 11.3.10 | 0.85.0 | 2025-08-22 04:37
-kube-prometheus-stack | 94.6.0 | v0.95.2 | 2026-12-09 03:28
-kube-state-metrics | 9.1.1 | 2.20.0 | 2026-12-02 22:02
+kube-prometheus-stack | 94.7.1 | v0.95.2 | 2026-12-10 15:50
+kube-state-metrics | 9.2.0 | 2.21.0 | 2026-12-10 15:50
 kubed | v0.13.2 | v0.13.2 | 2022-02-25 01:48
 kubernetes-dashboard | 7.14.0 |  | 2025-10-30 22:06
 linkerd2 | 2.10.2 | stable-2.10.2 | 2022-03-01 23:05
@@ -190,7 +190,7 @@ opensearch | 3.11.0 | 3.10.1 | 2026-11-26 11:58
 opensearch-dashboards | 3.10.0 | 3.10.0 | 2026-11-18 20:04
 postgres-operator | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 postgres-operator-ui | 1.7.1 | 1.7.1 | 2022-03-01 23:05
-prometheus | 31.0.2 | v3.16.0 | 2026-12-04 00:46
+prometheus | 31.1.0 | v3.16.0 | 2026-12-10 15:50
 prometheus-blackbox-exporter | 12.1.1 | v0.30.0 | 2026-12-09 03:28
 prometheus-mysql-exporter | 2.17.1 | v0.21.0 | 2026-11-06 07:18
 prometheus-nats-exporter | 2.23.4 | 0.20.3 | 2026-11-07 02:56
