@@ -9209,3 +9209,6 @@ main,kube-prometheus-stack,94.7.1,v0.95.2,2026-12-10T07:23:02.731Z
 main,prometheus-postgres-exporter,8.4.0,v0.21.1,2026-12-10T13:30:11.771Z
 main,kube-prometheus-stack,95.0.0,v0.95.2,2026-12-10T16:30:36.168Z
 main,argo-cd,10.20.9,v3.6.6,2026-12-10T10:22:56.418Z
+main,prometheus,31.2.0,v3.17.0,2026-12-11T11:23:03.032Z
+main,kube-prometheus-stack,96.2.1,v0.95.2,2026-12-11T16:12:05.147Z
+main,victoria-metrics-k8s-stack,0.100.2,v1.158.0,2026-12-11T05:37:49.827Z

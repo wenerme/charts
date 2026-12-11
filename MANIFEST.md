@@ -80,7 +80,7 @@ ingresses | 1.0.0 |  | 2022-03-01 23:05
 juicefs-csi-driver | 0.34.0 | 0.34.0 | 2026-11-20 16:55
 keycloak | 16.1.0 | 16.1.0 | 2022-03-01 23:05
 kube-prometheus | 11.3.10 | 0.85.0 | 2025-08-22 04:37
-kube-prometheus-stack | 95.0.0 | v0.95.2 | 2026-12-11 09:07
+kube-prometheus-stack | 96.2.1 | v0.95.2 | 2026-12-12 00:55
 kube-state-metrics | 9.2.0 | 2.21.0 | 2026-12-10 15:50
 kubed | v0.13.2 | v0.13.2 | 2022-02-25 01:48
 kubernetes-dashboard | 7.14.0 |  | 2025-10-30 22:06
@@ -105,7 +105,7 @@ opensearch | 3.11.0 | 3.10.1 | 2026-11-26 11:58
 opensearch-dashboards | 3.10.0 | 3.10.0 | 2026-11-18 20:04
 postgres-operator | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 postgres-operator-ui | 1.7.1 | 1.7.1 | 2022-03-01 23:05
-prometheus | 31.1.0 | v3.16.0 | 2026-12-10 15:50
+prometheus | 31.2.0 | v3.17.0 | 2026-12-12 00:55
 prometheus-blackbox-exporter | 12.1.1 | v0.30.0 | 2026-12-09 03:28
 prometheus-mysql-exporter | 2.17.1 | v0.21.0 | 2026-11-06 07:18
 prometheus-nats-exporter | 2.23.4 | 0.20.3 | 2026-11-07 02:56
@@ -129,7 +129,7 @@ traefik | 9.1.1 | 2.2.8 | 2020-09-04 22:51
 vault | 0.35.0 | 2.2.2 | 2026-11-30 19:07
 vector | 0.63.0 | 0.63.0-distroless-libc | 2026-12-01 08:14
 verdaccio | 7.6.0 | 7.1.1 | 2026-11-16 03:04
-victoria-metrics-k8s-stack | 0.100.1 | v1.158.0 | 2026-12-09 03:28
+victoria-metrics-k8s-stack | 0.100.2 | v1.158.0 | 2026-12-12 00:55
 victoria-metrics-operator | 0.69.0 | v0.76.0 | 2026-11-28 07:15
 wiki | 2.2.0 | latest | 2022-03-01 23:05
 yugabyte | 2026.1.3 | 2026.1.3.0-b100 | 2026-11-06 07:18
