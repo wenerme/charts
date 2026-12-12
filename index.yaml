@@ -31956,6 +31956,33 @@ entries:
   argo-events:
   - annotations:
       artifacthub.io/changes: |
+        - kind: changed
+          description: Bump argo-events to v1.9.13
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.9.13
+    created: "2026-12-12T08:38:04.51358919Z"
+    description: A Helm chart for Argo Events, the event-driven workflow automation
+      framework
+    digest: 0f2643f6d3633545634367a186f4953f0200a6c6892a6c08a93533c1793aaca3
+    home: https://github.com/argoproj/argo-helm
+    icon: https://avatars.githubusercontent.com/u/30269780?s=200&v=4
+    keywords:
+    - argoproj
+    - argo-events
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argo-events
+    sources:
+    - https://github.com/argoproj/argo-events
+    urls:
+    - argo-events-2.4.29.tgz
+    version: 2.4.29
+  - annotations:
+      artifacthub.io/changes: |
         - kind: fixed
           description: Render maxUnavailable 0 correctly in the controller and webhook PodDisruptionBudget templates
       artifacthub.io/signKey: |
@@ -32659,6 +32686,32 @@ entries:
     - argo-events-2.4.0.tgz
     version: 2.4.0
   argo-rollouts:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Bump argo-rollouts to v1.11.0
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.11.0
+    created: "2026-12-12T08:38:04.516623225Z"
+    description: A Helm chart for Argo Rollouts
+    digest: 57ffb7ceb21c2f9a7c4c32269c084f44b7b7da805f5d0a27411cb3977fa5b84b
+    home: https://github.com/argoproj/argo-helm
+    icon: https://argoproj.github.io/argo-rollouts/assets/logo.png
+    keywords:
+    - argoproj
+    - argo-rollouts
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argo-rollouts
+    sources:
+    - https://github.com/argoproj/argo-rollouts
+    urls:
+    - argo-rollouts-2.44.0.tgz
+    version: 2.44.0
   - annotations:
       artifacthub.io/changes: |
         - kind: fixed
@@ -40961,6 +41014,33 @@ entries:
     - argocd-applicationset-0.1.5.tgz
     version: 0.1.5
   argocd-image-updater:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: fixed
+          description: Correct the config key named in the extraArgs description
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.5.0
+    created: "2026-12-12T08:38:04.517432393Z"
+    description: A Helm chart for Argo CD Image Updater, a tool to automatically update
+      the container images of Kubernetes workloads which are managed by Argo CD
+    digest: 02d44492b6f45b5b5b57679c5c09e6dcc34d3e98fcda30c9bc72ab6e361bf667
+    home: https://github.com/argoproj-labs/argocd-image-updater
+    icon: https://argocd-image-updater.readthedocs.io/en/stable/assets/logo.png
+    keywords:
+    - argoproj
+    - argocd
+    - gitops
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argocd-image-updater
+    type: application
+    urls:
+    - argocd-image-updater-1.5.2.tgz
+    version: 1.5.2
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
@@ -199207,6 +199287,62 @@ entries:
     version: 1.0.0
   meshery:
   - apiVersion: v2
+    appVersion: v1.0.87
+    created: "2026-12-12T08:38:11.374956176Z"
+    dependencies:
+    - condition: meshery-istio.enabled
+      name: meshery-istio
+      repository: ""
+      version: 0.7.0
+    - condition: meshery-linkerd.enabled
+      name: meshery-linkerd
+      repository: ""
+      version: 0.7.0
+    - condition: meshery-consul.enabled
+      name: meshery-consul
+      repository: ""
+      version: 0.7.0
+    - condition: meshery-kuma.enabled
+      name: meshery-kuma
+      repository: ""
+      version: 0.7.0
+    - condition: meshery-nsm.enabled
+      name: meshery-nsm
+      repository: ""
+      version: 0.7.0
+    - condition: meshery-traefik-mesh.enabled
+      name: meshery-traefik-mesh
+      repository: ""
+      version: 0.7.0
+    - condition: meshery-cilium.enabled
+      name: meshery-cilium
+      repository: ""
+      version: 0.7.0
+    - condition: meshery-operator.enabled
+      name: meshery-operator
+      repository: file://../meshery-operator
+      version: 1.0.7
+    description: Meshery chart for deploying Meshery and Meshery's adapters.
+    digest: 7a4326f9a6c0dd02683b5259a15fb3ca172da16a0f5c00ff6821c2a44f2017b3
+    icon: https://meshery.io/images/logos/meshery-logo.png
+    keywords:
+    - meshery
+    - meshery-istio
+    - meshery-linkerd
+    - meshery-consul
+    - meshery-kuma
+    - meshery-nsm
+    - meshery-traefik-mesh
+    - meshery-operator
+    maintainers:
+    - email: maintainers@meshery.io
+      name: Meshery Authors
+    name: meshery
+    type: application
+    urls:
+    - meshery-v1.0.87.tgz
+    version: v1.0.87
+  - apiVersion: v2
     appVersion: v1.0.86
     created: "2026-12-05T01:14:20.896227553Z"
     dependencies:
@@ -348573,4 +348709,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-12-11T16:55:22.219584211Z"
+generated: "2026-12-12T08:38:11.371945616Z"
