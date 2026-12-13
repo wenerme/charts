@@ -112,7 +112,7 @@ prometheus-nats-exporter | 2.23.4 | 0.20.3 | 2026-11-07 02:56
 prometheus-node-exporter | 6.0.0 | 1.13.1 | 2026-11-22 23:57
 prometheus-postgres-exporter | 8.4.0 | v0.21.1 | 2026-12-11 09:07
 prometheus-pushgateway | 3.11.2 | v1.11.4 | 2026-11-08 05:03
-prometheus-redis-exporter | 6.39.0 | v1.99.0 | 2026-11-25 02:40
+prometheus-redis-exporter | 6.40.0 | v1.100.0 | 2026-12-13 22:10
 prometheus-snmp-exporter | 9.21.1 | v0.31.0 | 2026-11-11 14:56
 prometheus-statsd-exporter | 1.1.1 | v0.28.0 | 2026-11-03 14:22
 prometheus-target | 1.0.0 |  | 2022-03-01 23:05
