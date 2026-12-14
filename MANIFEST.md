@@ -42,19 +42,19 @@ https://stakater.github.io/stakater-charts | 1
 
 Name | Version | App Version | Created
 -----|---------|-------------|--------
-alertmanager | 2.5.3 | v0.35.1 | 2026-12-04 00:46
+alertmanager | 2.6.0 | v0.35.1 | 2026-12-15 07:09
 alpine | 1.0.0 | 3.12.0 | 2022-03-01 23:04
 ambassador | 6.9.5 | 1.14.4 | 2022-06-14 06:04
 apisix | 3.1.0 | 3.21.0 | 2026-11-20 16:55
 apisix-dashboard | 0.8.4 | 3.0.0 | 2026-11-20 16:55
 apisix-ingress-controller | 1.5.2 | 2.2.0 | 2026-12-10 15:50
 argo | 1.0.0 | v2.12.5 | 2022-03-01 23:04
-argo-cd | 10.20.9 | v3.6.6 | 2026-12-11 09:07
+argo-cd | 10.20.12 | v3.6.6 | 2026-12-15 07:09
 argo-events | 2.4.29 | v1.9.13 | 2026-12-12 16:38
-argo-rollouts | 2.44.0 | v1.11.0 | 2026-12-12 16:38
-argo-workflows | 2.0.21 | v4.1.7 | 2026-12-09 03:28
+argo-rollouts | 2.44.1 | v1.11.0 | 2026-12-15 07:09
+argo-workflows | 2.0.22 | v4.1.7 | 2026-12-15 07:09
 argocd-applicationset | 1.12.1 | v0.4.1 | 2022-05-07 00:44
-argocd-image-updater | 1.5.2 | v1.5.0 | 2026-12-12 16:38
+argocd-image-updater | 1.5.3 | v1.5.1 | 2026-12-15 07:09
 argocd-notifications | 1.8.1 | v1.2.1 | 2022-05-07 00:44
 athens-proxy | 0.5.2 | 0.11.1 | 2022-05-07 00:44
 cadence | 0.23.0 | 0.23.2 | 2022-03-01 23:05
@@ -127,7 +127,7 @@ superset | 0.23.1 | 6.1.0 | 2026-12-13 08:55
 temporal | 0.15.1 | 1.15.1 | 2022-03-01 23:05
 traefik | 9.1.1 | 2.2.8 | 2020-09-04 22:51
 vault | 0.35.0 | 2.2.2 | 2026-11-30 19:07
-vector | 0.63.0 | 0.63.0-distroless-libc | 2026-12-01 08:14
+vector | 0.64.0 | 0.64.0-distroless-libc | 2026-12-15 07:09
 verdaccio | 7.6.0 | 7.1.1 | 2026-11-16 03:04
 victoria-metrics-k8s-stack | 0.100.2 | v1.158.0 | 2026-12-12 00:55
 victoria-metrics-operator | 0.69.0 | v0.76.0 | 2026-11-28 07:15
