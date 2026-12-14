@@ -8,6 +8,36 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: v0.35.1
+    created: "2026-12-14T23:09:27.593661914Z"
+    description: The Alertmanager handles alerts sent by client applications such
+      as the Prometheus server.
+    digest: 24e0fa7bddcc999913277b22c84d40e209d6b97baaeaca638f9f772c80a4d8a2
+    home: https://prometheus.io/
+    icon: https://raw.githubusercontent.com/prometheus/prometheus.github.io/master/assets/prometheus_logo-cb55bb5c346.png
+    keywords:
+    - monitoring
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: monotek23@gmail.com
+      name: monotek
+      url: https://github.com/monotek
+    - email: naseem@transit.app
+      name: naseemkullah
+      url: https://github.com/naseemkullah
+    name: alertmanager
+    sources:
+    - https://github.com/prometheus/alertmanager
+    type: application
+    urls:
+    - alertmanager-2.6.0.tgz
+    version: 2.6.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/prometheus-community/helm-charts
+    apiVersion: v2
+    appVersion: v0.35.1
     created: "2026-12-03T16:46:59.063764346Z"
     description: The Alertmanager handles alerts sent by client applications such
       as the Prometheus server.
@@ -6721,6 +6751,41 @@ entries:
     - argo-0.16.2.tgz
     version: 0.16.2
   argo-cd:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: fixed
+          description: Read the documented commitServer.extraEnvFrom value, still accepting commitServer.envFrom
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v3.6.6
+    created: "2026-12-14T23:09:37.834386163Z"
+    dependencies:
+    - condition: redis-ha.enabled
+      name: redis-ha
+      repository: https://dandydeveloper.github.io/charts/
+      version: 4.38.0
+    description: A Helm chart for Argo CD, a declarative, GitOps continuous delivery
+      tool for Kubernetes.
+    digest: f97db3ace770f5e137a21fe0faaa4b5b849276991c4062c1e88ace8b6c147d22
+    home: https://github.com/argoproj/argo-helm
+    icon: https://argo-cd.readthedocs.io/en/stable/assets/logo.png
+    keywords:
+    - argoproj
+    - argocd
+    - gitops
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argo-cd
+    sources:
+    - https://github.com/argoproj/argo-helm
+    - https://github.com/argoproj/argo-cd
+    urls:
+    - argo-cd-10.20.12.tgz
+    version: 10.20.12
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
@@ -32688,6 +32753,32 @@ entries:
   argo-rollouts:
   - annotations:
       artifacthub.io/changes: |
+        - kind: fixed
+          description: Grant create and delete on apisixroutes so the controller can manage APISIX header routes
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.11.0
+    created: "2026-12-14T23:09:37.83725093Z"
+    description: A Helm chart for Argo Rollouts
+    digest: 2bb1ec95c88266adf1ca9b532fcfbd5eddacf029cdf78c5c504f38a6741920ae
+    home: https://github.com/argoproj/argo-helm
+    icon: https://argoproj.github.io/argo-rollouts/assets/logo.png
+    keywords:
+    - argoproj
+    - argo-rollouts
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argo-rollouts
+    sources:
+    - https://github.com/argoproj/argo-rollouts
+    urls:
+    - argo-rollouts-2.44.1.tgz
+    version: 2.44.1
+  - annotations:
+      artifacthub.io/changes: |
         - kind: changed
           description: Bump argo-rollouts to v1.11.0
       artifacthub.io/signKey: |
@@ -34431,6 +34522,30 @@ entries:
     - argo-rollouts-2.31.6.tgz
     version: 2.31.6
   argo-workflows:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: added
+          description: Add controller.metricsConfig.temporality for OTLP metric temporality
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v4.1.7
+    created: "2026-12-14T23:09:37.842355988Z"
+    description: A Helm chart for Argo Workflows
+    digest: 2698b0df4f9092f01147a2be6f781fbf35cd423ce181b5a381cd88930313c76d
+    home: https://github.com/argoproj/argo-helm
+    icon: https://argo-workflows.readthedocs.io/en/stable/assets/logo.png
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argo-workflows
+    sources:
+    - https://github.com/argoproj/argo-workflows
+    type: application
+    urls:
+    - argo-workflows-2.0.22.tgz
+    version: 2.0.22
   - annotations:
       artifacthub.io/changes: |
         - kind: fixed
@@ -41014,6 +41129,33 @@ entries:
     - argocd-applicationset-0.1.5.tgz
     version: 0.1.5
   argocd-image-updater:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Bump argocd-image-updater to v1.5.1
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.5.1
+    created: "2026-12-14T23:09:37.843455898Z"
+    description: A Helm chart for Argo CD Image Updater, a tool to automatically update
+      the container images of Kubernetes workloads which are managed by Argo CD
+    digest: e8b2b44c26d65cf942e828a8aed0b940738176e45befa059e1b743161052bffb
+    home: https://github.com/argoproj-labs/argocd-image-updater
+    icon: https://argocd-image-updater.readthedocs.io/en/stable/assets/logo.png
+    keywords:
+    - argoproj
+    - argocd
+    - gitops
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argocd-image-updater
+    type: application
+    urls:
+    - argocd-image-updater-1.5.3.tgz
+    version: 1.5.3
   - annotations:
       artifacthub.io/changes: |
         - kind: fixed
@@ -320727,6 +320869,43 @@ entries:
   - annotations:
       artifacthub.io/images: |
         - name: vector
+          image: timberio/vector:0.64.0-distroless-libc
+        - name: haproxy
+          image: haproxytech/haproxy-alpine:2.6.12
+      artifacthub.io/license: MPL-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/vectordotdev/helm-charts
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 0.64.0-distroless-libc
+    created: "2026-12-14T23:09:12.693639114Z"
+    description: Helm chart for Vector, a lightweight, ultra-fast tool for building
+      observability pipelines
+    digest: 7a72726baadba80049c6f4289813830c369ea8ced47ef5aad070fa0a5a74b64b
+    home: https://vector.dev/
+    icon: https://vector.dev/press/vector-icon.svg
+    keywords:
+    - vector
+    - events
+    - logs
+    - metrics
+    - observability
+    - stream-processing
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: vector@datadoghq.com
+      name: Datadog
+    name: vector
+    sources:
+    - https://github.com/vectordotdev/vector/
+    type: application
+    urls:
+    - vector-0.64.0.tgz
+    version: 0.64.0
+  - annotations:
+      artifacthub.io/images: |
+        - name: vector
           image: timberio/vector:0.63.0-distroless-libc
         - name: haproxy
           image: haproxytech/haproxy-alpine:2.6.12
@@ -348760,4 +348939,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-12-13T14:10:41.558708954Z"
+generated: "2026-12-14T23:09:37.817570089Z"
