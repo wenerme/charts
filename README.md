@@ -135,7 +135,7 @@ apisix-dashboard | 0.8.4 | 3.0.0 | 2026-11-20 16:55
 apisix-ingress-controller | 1.5.2 | 2.2.0 | 2026-12-10 15:50
 argo | 1.0.0 | v2.12.5 | 2022-03-01 23:04
 argo-cd | 10.20.12 | v3.6.6 | 2026-12-15 07:09
-argo-events | 2.4.29 | v1.9.13 | 2026-12-12 16:38
+argo-events | 2.4.30 | v1.9.13 | 2026-12-16 15:54
 argo-rollouts | 2.44.1 | v1.11.0 | 2026-12-15 07:09
 argo-workflows | 2.0.22 | v4.1.7 | 2026-12-15 07:09
 argocd-applicationset | 1.12.1 | v0.4.1 | 2022-05-07 00:44
@@ -165,7 +165,7 @@ ingresses | 1.0.0 |  | 2022-03-01 23:05
 juicefs-csi-driver | 0.34.0 | 0.34.0 | 2026-11-20 16:55
 keycloak | 16.1.0 | 16.1.0 | 2022-03-01 23:05
 kube-prometheus | 11.3.10 | 0.85.0 | 2025-08-22 04:37
-kube-prometheus-stack | 96.2.2 | v0.95.2 | 2026-12-16 00:58
+kube-prometheus-stack | 96.3.0 | v0.95.2 | 2026-12-16 15:54
 kube-state-metrics | 9.2.0 | 2.21.0 | 2026-12-10 15:50
 kubed | v0.13.2 | v0.13.2 | 2022-02-25 01:48
 kubernetes-dashboard | 7.14.0 |  | 2025-10-30 22:06
