@@ -44891,6 +44891,22 @@ entries:
     version: v0.15.2
   cockroachdb:
   - apiVersion: v1
+    appVersion: 26.4.3
+    created: "2026-12-16T18:41:53.531854464Z"
+    description: CockroachDB is a scalable, survivable, strongly-consistent SQL database.
+    digest: 6c17989c4a5065b0ebd2596440fe0eed4353443f9cec68cfe810f644e4a1c58d
+    home: https://www.cockroachlabs.com
+    icon: https://raw.githubusercontent.com/cockroachdb/cockroach/master/docs/media/cockroach_db.png
+    maintainers:
+    - email: helm-charts@cockroachlabs.com
+      name: cockroachlabs
+    name: cockroachdb
+    sources:
+    - https://github.com/cockroachdb/cockroach
+    urls:
+    - cockroachdb-23.0.4.tgz
+    version: 23.0.4
+  - apiVersion: v1
     appVersion: 26.4.2
     created: "2026-12-03T16:47:14.51535885Z"
     description: CockroachDB is a scalable, survivable, strongly-consistent SQL database.
@@ -81512,6 +81528,27 @@ entries:
     - gitlab-5.0.5.tgz
     version: 5.0.5
   gitlab-runner:
+  - apiVersion: v1
+    appVersion: 19.7.0
+    created: "2026-12-16T18:42:00.717285591Z"
+    description: GitLab Runner
+    digest: e5f3aab398fcc1d8bd4b76b289e18c428b6a7f6a9fbe2d5bfa1c138b02633d0e
+    icon: https://gitlab.com/uploads/-/system/project/avatar/250833/runner_logo.png
+    keywords:
+    - git
+    - ci
+    - deploy
+    maintainers:
+    - email: support@gitlab.com
+      name: GitLab Inc.
+    name: gitlab-runner
+    sources:
+    - https://gitlab.com/gitlab-org/charts/gitlab-runner
+    - https://gitlab.com/gitlab-org/gitlab-runner
+    - https://docs.gitlab.com/runner/
+    urls:
+    - gitlab-runner-0.96.0.tgz
+    version: 0.96.0
   - apiVersion: v1
     appVersion: 19.6.2
     created: "2026-12-03T16:47:24.77311396Z"
@@ -278197,6 +278234,40 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: 1.13.1
+    created: "2026-12-16T18:41:46.52339728Z"
+    description: A Helm chart for prometheus node-exporter
+    digest: f38ac407defe345a25cb3174af17673c09e0f00a52d2bdf4394b4483d0645662
+    home: https://github.com/prometheus/node_exporter/
+    icon: https://raw.githubusercontent.com/cncf/artwork/refs/heads/main/projects/prometheus/icon/color/prometheus-icon-color.svg
+    keywords:
+    - node-exporter
+    - prometheus
+    - exporter
+    maintainers:
+    - email: gianrubio@gmail.com
+      name: gianrubio
+      url: https://github.com/gianrubio
+    - email: zanhsieh@gmail.com
+      name: zanhsieh
+      url: https://github.com/zanhsieh
+    - email: rootsandtrees@posteo.de
+      name: zeritti
+      url: https://github.com/zeritti
+    name: prometheus-node-exporter
+    sources:
+    - https://github.com/prometheus-community/helm-charts
+    - https://github.com/prometheus/node_exporter/
+    type: application
+    urls:
+    - prometheus-node-exporter-6.0.1.tgz
+    version: 6.0.1
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/prometheus-community/helm-charts
+    apiVersion: v2
+    appVersion: 1.13.1
     created: "2026-11-22T15:57:40.613710206Z"
     description: A Helm chart for prometheus node-exporter
     digest: 9e5f54b9e5cd8ff8938a3b46fb10f972f6e384aaf83668d4970bf3ee3d025e87
@@ -349335,4 +349406,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-12-16T07:54:28.154887353Z"
+generated: "2026-12-16T18:42:00.715913447Z"
