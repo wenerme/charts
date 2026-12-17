@@ -9237,3 +9237,7 @@ main,gitlab-runner,0.96.0,19.7.0,2026-12-16T11:06:19.877Z
 main,prometheus,31.3.1,v3.17.0,2026-12-16T18:45:21.877Z
 main,kube-prometheus-stack,96.4.0,v0.95.2,2026-12-16T19:59:47.188Z
 main,kube-prometheus-stack,96.5.0,v0.95.2,2026-12-17T02:41:42.056Z
+main,cert-manager,v1.22.0,v1.22.0,2026-12-17T17:03:36.685Z
+main,kube-prometheus-stack,96.6.0,v0.95.2,2026-12-17T16:36:44.953Z
+main,gitlab,10.7.0,v19.7.0,2026-12-17T14:01:47.291Z
+haproxytech,haproxy,1.32.1,3.5.1,2026-12-17T18:23:58.932Z
