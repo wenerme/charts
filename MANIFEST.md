@@ -80,7 +80,7 @@ ingresses | 1.0.0 |  | 2022-03-01 23:05
 juicefs-csi-driver | 0.34.0 | 0.34.0 | 2026-11-20 16:55
 keycloak | 16.1.0 | 16.1.0 | 2022-03-01 23:05
 kube-prometheus | 11.3.10 | 0.85.0 | 2025-08-22 04:37
-kube-prometheus-stack | 96.3.0 | v0.95.2 | 2026-12-16 15:54
+kube-prometheus-stack | 96.4.0 | v0.95.2 | 2026-12-17 08:45
 kube-state-metrics | 9.2.0 | 2.21.0 | 2026-12-10 15:50
 kubed | v0.13.2 | v0.13.2 | 2022-02-25 01:48
 kubernetes-dashboard | 7.14.0 |  | 2025-10-30 22:06
@@ -105,7 +105,7 @@ opensearch | 3.11.0 | 3.10.1 | 2026-11-26 11:58
 opensearch-dashboards | 3.10.0 | 3.10.0 | 2026-11-18 20:04
 postgres-operator | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 postgres-operator-ui | 1.7.1 | 1.7.1 | 2022-03-01 23:05
-prometheus | 31.3.0 | v3.17.0 | 2026-12-16 00:58
+prometheus | 31.3.1 | v3.17.0 | 2026-12-17 08:45
 prometheus-blackbox-exporter | 12.1.1 | v0.30.0 | 2026-12-09 03:28
 prometheus-mysql-exporter | 2.17.1 | v0.21.0 | 2026-11-06 07:18
 prometheus-nats-exporter | 2.23.4 | 0.20.3 | 2026-11-07 02:56
