@@ -9244,3 +9244,4 @@ haproxytech,haproxy,1.32.1,3.5.1,2026-12-17T18:23:58.932Z
 main,kube-prometheus-stack,96.7.0,v0.95.2,2026-12-17T22:47:39.625Z
 haproxytech,kubernetes-ingress,1.58.3,3.4.4,2026-12-18T00:10:46.588Z
 main,kube-prometheus-stack,96.8.1,v0.96.0,2026-12-18T12:18:59.407Z
+main,external-secrets,3.0.0,v3.0.0,2026-12-18T15:33:27.939Z
