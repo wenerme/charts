@@ -9241,3 +9241,5 @@ main,cert-manager,v1.22.0,v1.22.0,2026-12-17T17:03:36.685Z
 main,kube-prometheus-stack,96.6.0,v0.95.2,2026-12-17T16:36:44.953Z
 main,gitlab,10.7.0,v19.7.0,2026-12-17T14:01:47.291Z
 haproxytech,haproxy,1.32.1,3.5.1,2026-12-17T18:23:58.932Z
+main,kube-prometheus-stack,96.7.0,v0.95.2,2026-12-17T22:47:39.625Z
+haproxytech,kubernetes-ingress,1.58.3,3.4.4,2026-12-18T00:10:46.588Z
