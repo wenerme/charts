@@ -32021,6 +32021,33 @@ entries:
   argo-events:
   - annotations:
       artifacthub.io/changes: |
+        - kind: changed
+          description: Sync JetStream versions with Argo Events v1.9.13 and point latest at NATS 2.14.4
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.9.13
+    created: "2026-12-21T21:15:13.655876508Z"
+    description: A Helm chart for Argo Events, the event-driven workflow automation
+      framework
+    digest: 4be9eb45dbfd0686b9556578b5446a2a0a2d5c9df295c862b6902155d4692964
+    home: https://github.com/argoproj/argo-helm
+    icon: https://avatars.githubusercontent.com/u/30269780?s=200&v=4
+    keywords:
+    - argoproj
+    - argo-events
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argo-events
+    sources:
+    - https://github.com/argoproj/argo-events
+    urls:
+    - argo-events-2.5.0.tgz
+    version: 2.5.0
+  - annotations:
+      artifacthub.io/changes: |
         - kind: added
           description: Support pulling the NATS and JetStream EventBus images from another registry with imageRegistry
       artifacthub.io/signKey: |
@@ -32778,6 +32805,32 @@ entries:
     - argo-events-2.4.0.tgz
     version: 2.4.0
   argo-rollouts:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: fixed
+          description: Pass dashboard.service.targetPort to the dashboard as --port so it listens on the port the Service targets
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.11.0
+    created: "2026-12-21T21:15:13.659905856Z"
+    description: A Helm chart for Argo Rollouts
+    digest: b18653d5b25ae50e46cf856570d2794a35f81e8affbb843590fd496abf6aff13
+    home: https://github.com/argoproj/argo-helm
+    icon: https://argoproj.github.io/argo-rollouts/assets/logo.png
+    keywords:
+    - argoproj
+    - argo-rollouts
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argo-rollouts
+    sources:
+    - https://github.com/argoproj/argo-rollouts
+    urls:
+    - argo-rollouts-2.44.2.tgz
+    version: 2.44.2
   - annotations:
       artifacthub.io/changes: |
         - kind: fixed
@@ -41156,6 +41209,33 @@ entries:
     - argocd-applicationset-0.1.5.tgz
     version: 0.1.5
   argocd-image-updater:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: fixed
+          description: Render service.externalIPs as a list so more than one IP works. A string value no longer renders, so set it as a list
+      artifacthub.io/signKey: |
+        fingerprint: 2B8F22F57260EFA67BE1C5824B11F800CD9D2252
+        url: https://argoproj.github.io/argo-helm/pgp_keys.asc
+    apiVersion: v2
+    appVersion: v1.5.1
+    created: "2026-12-21T21:15:13.660776762Z"
+    description: A Helm chart for Argo CD Image Updater, a tool to automatically update
+      the container images of Kubernetes workloads which are managed by Argo CD
+    digest: 9bfbe0975975798ee9e78ceb19c9e8f0682acf2c5c69b7e7e4eca1d53cd40fe0
+    home: https://github.com/argoproj-labs/argocd-image-updater
+    icon: https://argocd-image-updater.readthedocs.io/en/stable/assets/logo.png
+    keywords:
+    - argoproj
+    - argocd
+    - gitops
+    maintainers:
+    - name: argoproj
+      url: https://argoproj.github.io/
+    name: argocd-image-updater
+    type: application
+    urls:
+    - argocd-image-updater-1.5.4.tgz
+    version: 1.5.4
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
@@ -248267,6 +248347,26 @@ entries:
     version: 1.0.0
   nats:
   - apiVersion: v2
+    appVersion: 2.15.4
+    created: "2026-12-21T21:15:05.762073172Z"
+    description: A Helm chart for the NATS.io High Speed Cloud Native Distributed
+      Communications Technology.
+    digest: edb06ed617d148fcb87eb9db6b2fc040181c0745ecfa24b5fc709f03a11f3c33
+    home: http://github.com/nats-io/k8s
+    icon: https://nats.io/img/nats-icon-color.png
+    keywords:
+    - nats
+    - messaging
+    - cncf
+    maintainers:
+    - email: info@nats.io
+      name: The NATS Authors
+      url: https://github.com/nats-io
+    name: nats
+    urls:
+    - nats-2.15.4.tgz
+    version: 2.15.4
+  - apiVersion: v2
     appVersion: 2.15.3
     created: "2026-11-19T10:38:08.287811774Z"
     description: A Helm chart for the NATS.io High Speed Cloud Native Distributed
@@ -350309,4 +350409,4 @@ entries:
     urls:
     - yugabyte-2.3.0.tgz
     version: 2.3.0
-generated: "2026-12-21T12:12:24.876673081Z"
+generated: "2026-12-21T21:15:13.653629202Z"
