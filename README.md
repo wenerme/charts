@@ -135,11 +135,11 @@ apisix-dashboard | 0.8.4 | 3.0.0 | 2026-11-20 16:55
 apisix-ingress-controller | 1.5.2 | 2.2.0 | 2026-12-10 15:50
 argo | 1.0.0 | v2.12.5 | 2022-03-01 23:04
 argo-cd | 10.20.12 | v3.6.6 | 2026-12-15 07:09
-argo-events | 2.4.30 | v1.9.13 | 2026-12-16 15:54
-argo-rollouts | 2.44.1 | v1.11.0 | 2026-12-15 07:09
+argo-events | 2.5.0 | v1.9.13 | 2026-12-22 05:15
+argo-rollouts | 2.44.2 | v1.11.0 | 2026-12-22 05:15
 argo-workflows | 2.0.22 | v4.1.7 | 2026-12-15 07:09
 argocd-applicationset | 1.12.1 | v0.4.1 | 2022-05-07 00:44
-argocd-image-updater | 1.5.3 | v1.5.1 | 2026-12-15 07:09
+argocd-image-updater | 1.5.4 | v1.5.1 | 2026-12-22 05:15
 argocd-notifications | 1.8.1 | v1.2.1 | 2022-05-07 00:44
 athens-proxy | 0.5.2 | 0.11.1 | 2022-05-07 00:44
 cadence | 0.23.0 | 0.23.2 | 2022-03-01 23:05
@@ -181,7 +181,7 @@ minio | 8.0.10 | master | 2022-03-01 23:05
 minio-console | 1.0.3 | v0.13.2 | 2022-03-01 23:05
 minio-operator | 4.3.7 | v4.3.7 | 2022-02-25 07:49
 minio-standalone | 1.0.2 | RELEASE.2022-01-04T07-41-07Z | 2022-03-01 23:05
-nats | 2.15.3 | 2.15.3 | 2026-11-19 18:38
+nats | 2.15.4 | 2.15.4 | 2026-12-22 05:15
 nats-account-server | 0.8.1 | 1.0.0 | 2025-10-16 01:35
 nfs-subdir-external-provisioner | 4.0.18 | 4.0.2 | 2023-03-14 04:33
 oauth2-proxy | 1.0.2 | v7.2.1 | 2022-03-01 23:05

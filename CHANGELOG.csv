@@ -9250,3 +9250,7 @@ main,kube-prometheus-stack,96.9.0,v0.96.0,2026-12-19T14:10:58.289Z
 main,kube-prometheus-stack,96.9.1,v0.96.0,2026-12-19T20:36:10.567Z
 main,victoria-metrics-k8s-stack,0.101.0,v1.159.0,2026-12-21T11:36:53.247Z
 main,hazelcast,5.12.0,5.7.0,2026-12-21T10:43:01.437Z
+main,nats,2.15.4,2.15.4,2026-12-21T16:11:21.399Z
+main,argo-events,2.5.0,v1.9.13,2026-12-21T12:24:04.733Z
+main,argo-rollouts,2.44.2,v1.11.0,2026-12-21T12:24:04.956Z
+main,argocd-image-updater,1.5.4,v1.5.1,2026-12-21T12:24:05.170Z
