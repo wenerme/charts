@@ -9262,3 +9262,5 @@ main,argo-events,2.5.1,v1.9.14,2026-12-22T12:13:28.105Z
 main,apisix-ingress-controller,1.6.0,2.3.0,2026-12-23T00:14:19.422Z
 main,kube-prometheus-stack,96.9.4,v0.96.0,2026-12-23T02:35:42.396Z
 haproxytech,haproxy,1.32.2,3.5.1,2026-12-23T06:42:46.055Z
+main,kube-prometheus-stack,96.9.5,v0.96.0,2026-12-23T21:39:15.704Z
+haproxytech,haproxy,1.32.3,3.5.2,2026-12-23T18:26:14.289Z
