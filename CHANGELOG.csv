@@ -9259,3 +9259,5 @@ main,kube-prometheus-stack,96.9.3,v0.96.0,2026-12-22T12:12:59.824Z
 main,argo-cd,10.20.13,v3.6.7,2026-12-22T12:29:51.277Z
 main,argo-workflows,2.0.23,v4.1.8,2026-12-22T12:18:02.126Z
 main,argo-events,2.5.1,v1.9.14,2026-12-22T12:13:28.105Z
+main,apisix-ingress-controller,1.6.0,2.3.0,2026-12-23T00:14:19.422Z
+main,kube-prometheus-stack,96.9.4,v0.96.0,2026-12-23T02:35:42.396Z
