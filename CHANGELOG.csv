@@ -9267,3 +9267,5 @@ haproxytech,haproxy,1.32.3,3.5.2,2026-12-23T18:26:14.289Z
 main,loki,7.8.0,3.6.21,2026-12-23T23:03:22.366Z
 main,argo-cd,10.20.14,v3.6.7,2026-12-24T08:38:28.578Z
 main,kube-prometheus-stack,96.9.6,v0.96.0,2026-12-25T17:04:38.572Z
+main,prometheus-postgres-exporter,8.4.1,v0.21.1,2026-12-25T19:29:42.774Z
+main,kube-prometheus-stack,96.10.0,v0.96.0,2026-12-25T17:11:34.136Z
