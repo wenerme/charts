@@ -9271,3 +9271,4 @@ main,prometheus-postgres-exporter,8.4.1,v0.21.1,2026-12-25T19:29:42.774Z
 main,kube-prometheus-stack,96.10.0,v0.96.0,2026-12-25T17:11:34.136Z
 main,kube-prometheus-stack,96.11.0,v0.96.0,2026-12-26T15:02:30.945Z
 main,victoria-metrics-k8s-stack,0.102.0,v1.159.0,2026-12-26T11:45:40.312Z
+main,prometheus-blackbox-exporter,13.0.0,v0.30.0,2026-12-26T19:17:43.381Z
