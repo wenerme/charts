@@ -165,7 +165,7 @@ ingresses | 1.0.0 |  | 2022-03-01 23:05
 juicefs-csi-driver | 0.34.0 | 0.34.0 | 2026-11-20 16:55
 keycloak | 16.1.0 | 16.1.0 | 2022-03-01 23:05
 kube-prometheus | 11.3.10 | 0.85.0 | 2025-08-22 04:37
-kube-prometheus-stack | 96.10.0 | v0.96.0 | 2026-12-26 06:04
+kube-prometheus-stack | 96.11.0 | v0.96.0 | 2026-12-26 23:38
 kube-state-metrics | 9.2.0 | 2.21.0 | 2026-12-10 15:50
 kubed | v0.13.2 | v0.13.2 | 2022-02-25 01:48
 kubernetes-dashboard | 7.14.0 |  | 2025-10-30 22:06
@@ -214,7 +214,7 @@ traefik | 9.1.1 | 2.2.8 | 2020-09-04 22:51
 vault | 0.35.0 | 2.2.2 | 2026-11-30 19:07
 vector | 0.64.0 | 0.64.0-distroless-libc | 2026-12-15 07:09
 verdaccio | 7.6.0 | 7.1.1 | 2026-11-16 03:04
-victoria-metrics-k8s-stack | 0.101.0 | v1.159.0 | 2026-12-21 20:12
+victoria-metrics-k8s-stack | 0.102.0 | v1.159.0 | 2026-12-26 23:38
 victoria-metrics-operator | 0.69.0 | v0.76.0 | 2026-11-28 07:15
 wiki | 2.2.0 | latest | 2022-03-01 23:05
 yugabyte | 2026.1.3 | 2026.1.3.0-b100 | 2026-11-06 07:18
