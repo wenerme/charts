@@ -190,7 +190,7 @@ opensearch | 3.11.0 | 3.10.1 | 2026-11-26 11:58
 opensearch-dashboards | 3.10.0 | 3.10.0 | 2026-11-18 20:04
 postgres-operator | 1.7.1 | 1.7.1 | 2022-03-01 23:05
 postgres-operator-ui | 1.7.1 | 1.7.1 | 2022-03-01 23:05
-prometheus | 31.3.1 | v3.17.0 | 2026-12-17 08:45
+prometheus | 31.3.3 | v3.17.0 | 2026-12-28 05:16
 prometheus-blackbox-exporter | 13.0.0 | v0.30.0 | 2026-12-27 03:58
 prometheus-mysql-exporter | 2.17.1 | v0.21.0 | 2026-11-06 07:18
 prometheus-nats-exporter | 2.23.4 | 0.20.3 | 2026-11-07 02:56
@@ -198,7 +198,7 @@ prometheus-node-exporter | 6.0.1 | 1.13.1 | 2026-12-17 02:41
 prometheus-postgres-exporter | 8.4.1 | v0.21.1 | 2026-12-26 06:04
 prometheus-pushgateway | 3.11.2 | v1.11.4 | 2026-11-08 05:03
 prometheus-redis-exporter | 6.40.0 | v1.100.0 | 2026-12-13 22:10
-prometheus-snmp-exporter | 9.22.0 | v0.31.0 | 2026-12-16 00:58
+prometheus-snmp-exporter | 9.22.1 | v0.31.0 | 2026-12-28 05:16
 prometheus-statsd-exporter | 1.1.1 | v0.28.0 | 2026-11-03 14:22
 prometheus-target | 1.0.0 |  | 2022-03-01 23:05
 rancher | 2.16.0 | v2.16.0 | 2026-12-01 08:15
