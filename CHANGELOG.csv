@@ -9275,3 +9275,4 @@ main,prometheus-blackbox-exporter,13.0.0,v0.30.0,2026-12-26T19:17:43.381Z
 main,haproxy-ingress,0.16.5,v0.16.5,2026-12-27T12:35:58.311Z
 main,prometheus-snmp-exporter,9.22.1,v0.31.0,2026-12-27T17:05:08.014Z
 main,prometheus,31.3.3,v3.17.0,2026-12-27T18:01:24.720Z
+main,kube-prometheus-stack,96.11.1,v0.96.0,2026-12-28T08:20:54.943Z
