@@ -9282,3 +9282,4 @@ main,alertmanager,2.6.1,v0.35.1,2026-12-28T15:19:15.548Z
 main,kube-prometheus-stack,96.11.2,v0.96.0,2026-12-29T09:30:31.478Z
 main,verdaccio,7.7.0,7.2.1,2026-12-29T08:27:14.792Z
 main,kube-prometheus-stack,96.13.0,v0.96.0,2026-12-29T16:40:33.230Z
+main,kube-prometheus-stack,96.13.1,v0.96.0,2026-12-29T19:12:14.969Z
