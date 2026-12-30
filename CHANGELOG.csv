@@ -9284,3 +9284,5 @@ main,verdaccio,7.7.0,7.2.1,2026-12-29T08:27:14.792Z
 main,kube-prometheus-stack,96.13.0,v0.96.0,2026-12-29T16:40:33.230Z
 main,kube-prometheus-stack,96.13.1,v0.96.0,2026-12-29T19:12:14.969Z
 main,prometheus-redis-exporter,6.41.0,v1.101.0,2026-12-30T01:01:49.747Z
+main,prometheus-redis-exporter,6.41.1,v1.101.1,2026-12-30T05:43:15.903Z
+main,argo-cd,10.20.15,v3.6.7,2026-12-30T07:45:40.710Z
