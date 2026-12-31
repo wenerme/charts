@@ -9291,3 +9291,5 @@ main,argo-cd,10.21.2,v3.6.7,2026-12-30T21:05:17.116Z
 main,argo-rollouts,2.44.3,v1.11.0,2026-12-30T13:34:46.126Z
 main,superset,0.24.0,6.1.0,2026-12-31T02:17:00.438Z
 main,kube-prometheus-stack,96.14.1,v0.96.0,2026-12-31T03:44:55.109Z
+main,prometheus-snmp-exporter,9.22.2,v0.31.0,2026-12-31T15:36:14.300Z
+main,kube-prometheus-stack,97.3.1,v0.96.0,2026-12-31T15:36:34.726Z

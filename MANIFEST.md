@@ -80,7 +80,7 @@ ingresses | 1.0.0 |  | 2022-03-01 23:05
 juicefs-csi-driver | 0.34.0 | 0.34.0 | 2026-11-20 16:55
 keycloak | 16.1.0 | 16.1.0 | 2022-03-01 23:05
 kube-prometheus | 11.3.10 | 0.85.0 | 2025-08-22 04:37
-kube-prometheus-stack | 96.14.1 | v0.96.0 | 2026-12-31 16:22
+kube-prometheus-stack | 97.3.1 | v0.96.0 | 2027-01-01 00:40
 kube-state-metrics | 9.2.0 | 2.21.0 | 2026-12-10 15:50
 kubed | v0.13.2 | v0.13.2 | 2022-02-25 01:48
 kubernetes-dashboard | 7.14.0 |  | 2025-10-30 22:06
@@ -113,7 +113,7 @@ prometheus-node-exporter | 6.0.1 | 1.13.1 | 2026-12-17 02:41
 prometheus-postgres-exporter | 8.4.1 | v0.21.1 | 2026-12-26 06:04
 prometheus-pushgateway | 3.11.2 | v1.11.4 | 2026-11-08 05:03
 prometheus-redis-exporter | 6.41.1 | v1.101.1 | 2026-12-30 21:02
-prometheus-snmp-exporter | 9.22.1 | v0.31.0 | 2026-12-28 05:16
+prometheus-snmp-exporter | 9.22.2 | v0.31.0 | 2027-01-01 00:40
 prometheus-statsd-exporter | 1.1.1 | v0.28.0 | 2026-11-03 14:22
 prometheus-target | 1.0.0 |  | 2022-03-01 23:05
 rancher | 2.16.0 | v2.16.0 | 2026-12-01 08:15
