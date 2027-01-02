@@ -9294,3 +9294,4 @@ main,kube-prometheus-stack,96.14.1,v0.96.0,2026-12-31T03:44:55.109Z
 main,prometheus-snmp-exporter,9.22.2,v0.31.0,2026-12-31T15:36:14.300Z
 main,kube-prometheus-stack,97.3.1,v0.96.0,2026-12-31T15:36:34.726Z
 main,prometheus,31.4.0,v3.17.0,2027-01-01T18:12:58.267Z
+main,argo-cd,10.21.3,v3.6.7,2027-01-02T14:59:33.803Z
